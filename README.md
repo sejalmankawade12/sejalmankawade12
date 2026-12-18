@@ -82,18 +82,31 @@ Areas of Interest
 * Data-Driven Decision Making
 
 
-
 Let’s Connect
 
-<p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sejal-mankawade-30839a336">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:sejalmank12@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
   <a href="https://github.com/sejalmankawade12">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
+<p align="center">
+  <b>Email:</b> sejalmank12@gmail.com
+  <br/>
+   <b>LinkedIn:</b> Sejal Mankawade
+</p>
+<p align="center">
+  Open to Data Analyst, Business Analyst and Data Science internship opportunities.
+</p>
+<p align="center">
+  Thanks for visiting my profile!
+</p>
 
-I’m always interested in connecting with people working in Data Analytics, Data Science and technology.
-
-Thanks for visiting my profile! ⭐
 
 
 
