@@ -4,20 +4,18 @@
   Turning data into meaningful insights and building analytical solutions to real-world business problems.
 </p>
 
-⸻
 
-👩‍💻 About Me
+About Me
 
-* 🎓 Third-year B.Tech student in Instrumentation & Control Engineering at Vishwakarma Institute of Technology, Pune.
-* 📊 Interested in Data Analytics, Business Intelligence, Financial Analytics and Machine Learning.
-* 💡 Passionate about transforming raw datasets into actionable business insights.
-* 🏦 Currently exploring real-world business problems in the BFSI domain, particularly credit risk, customer behaviour and customer retention.
-* 🚀 Building end-to-end data analytics and machine learning projects.
-* 📚 Continuously learning Python, SQL, statistics, data visualization and predictive modelling.
+*  Third-year B.Tech student in Instrumentation & Control Engineering at Vishwakarma Institute of Technology, Pune.
+* Interested in Data Analytics, Business Intelligence, Financial Analytics and Machine Learning.
+*  Passionate about transforming raw datasets into actionable business insights.
+*  Currently exploring real-world business problems in the BFSI domain, particularly credit risk, customer behaviour and customer retention.
+*  Building end-to-end data analytics and machine learning projects.
+* Continuously learning Python, SQL, statistics, data visualization and predictive modelling.
 
-⸻
 
-🔭 What I’m Currently Working On
+What I’m Currently Working On
 
 * Banking Customer Churn, Segmentation & Retention Analysis – Analysing customer behaviour, identifying churn patterns and developing data-driven retention strategies.
 * Loan Default Risk & Credit Portfolio Analysis – Investigating credit risk, borrower behaviour and loan portfolio performance using Python, SQL and Tableau.
@@ -25,9 +23,8 @@
 
 My focus is on developing projects that combine technical analysis with practical business recommendations.
 
-⸻
 
-🛠️ Technical Skills & Tools
+Technical Skills & Tools
 
 Programming Languages
 
@@ -65,9 +62,8 @@ Tools & Development
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 </p>
 
-⸻
 
-🚀 Featured Projects
+Featured Projects
 
 Project	Description	Technologies
 ⁠Loan Default Risk Analysis	Credit risk and lending portfolio analytics	Python, PostgreSQL, Tableau
@@ -75,9 +71,8 @@ Banking Customer Churn Analysis	Customer segmentation, churn analysis and retent
 Home Credit Default Risk Intelligence	Credit risk prediction using machine learning	Python, CatBoost, Streamlit
 Sleep Data Analysis	Exploring the relationship between lifestyle habits and sleep quality	Python
 
-⸻
 
-🎯 Areas of Interest
+Areas of Interest
 
 * Data Analytics & Business Intelligence
 * Financial Analytics & Credit Risk
@@ -86,18 +81,9 @@ Sleep Data Analysis	Exploring the relationship between lifestyle habits and slee
 * Predictive Modelling & Machine Learning
 * Data-Driven Decision Making
 
-⸻
 
-📈 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sejalmankawade12&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sejalmankawade12&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-⸻
-
-🤝 Let’s Connect
+Let’s Connect
 
 <p>
   <a href="https://github.com/sejalmankawade12">
